@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedades de los enlaces</title>
+    <style>
+        a{
+            text-decoration: none;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 3em;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        a:link{
+            background-color: blue;
+            color: white;
+        }
+        a:visited{
+            background-color: white;
+            color: black;
+        }
+        a:hover{
+            background-color: green;
+            color: red;
+        }
+        a:active{
+            font-weight: bold;
+            color: orange;
+            text-shadow: 3px 3px 5px black;
+        }
+        #boton-borde:link{
+            background-color: green;
+            color: red;
+        }
+          #boton-borde:visited{
+            background-color: black;
+            color: white;
+        }
+          #boton-borde:hover{
+            background-color: red;
+            color: yellow;
+            font-weight: bolder;
+        }
+          #boton-borde:active{
+            background-color: blue;
+            color: orange;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Propiedades de los enlaces</h1>
+    <a href="http://iesjuanbosco.es">Contacto</a>
+    <a id="boton-bordes" href="borders/index.html">bordes</a>
+</body>
+</html>
